@@ -1,0 +1,16 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Answer Sofia's questions on the packaging deadline and client approval (not yet known) | You | Today |
+| Reply to Helena with a reassuring status update and a firm answer on quantities | You | Not specified |
+| Hold a call with Helena | You | In the next few days |
+| Send Marek the AUBE status update for the management committee | You | In 2 days, before 9:00 |
+| Send Helena the matt brass renders | Sofia Reyes | Within 3 days |
+| Get Helena's decision on 300 extra lamps delivered after the launch | You | Within 4 days (needed for globe count) |
+| Confirm the exact number of globes to Aiko | Thomas Petit | Within 4 days |
+| Finalise the transport booking for the globes | Aiko Nguyen | Not specified |
+| Confirm with Helena when packaging files are needed and whether she must approve them | You | Not specified |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo | Sofia Reyes | Not specified |
+| Produce the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Deliver the 1,500 globes to the Light City site | Kofi Mensah | In 21 days |
+| Assemble the lamps | Thomas Petit | 2 weeks after globe delivery (about 35 days) |
+| Transport the lamps to the Bazar Betelgeuse warehouses | Not specified | About 38 days (3 days after assembly) |
